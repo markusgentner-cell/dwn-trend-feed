@@ -224,7 +224,9 @@ async function selectMenuOptionFromText(page, currentText, optionPattern, desire
     // Google sometimes ignores category/status/sort query parameters on initial load.
     // Enforce the desired view through the visible UI before reading rows.
     await ensureFilterByText(page, 'Alle Kategorien', 'Wirtschaft und Finanzen', /^Wirtschaft und Finanzen/);
-    await selectMenuOption(page, /Trendstatus auswählen/i, /aktive/i, /Nur aktive Trends/i, 'Status');
+    if (!(await hasVisibleExactText(page, 'Nur aktive Trends'))) {
+      await selectMenuOption(page, /Trendstatus auswählen/i, /aktive/i, /Nur aktive Trends/i, 'Status');
+    }
     await selectMenuOptionFromText(page, 'Nach Relevanz', /Suchvolumen/i, 'Nach Suchvolumen', 'Sortierung');
 
     await page.waitForTimeout(3000);
@@ -306,5 +308,6 @@ async function selectMenuOptionFromText(page, currentText, optionPattern, desire
   }
 })().catch(err => {
   console.error(err);
+  fs.writeFileSync('latest.json', JSON.stringify({ ok: false, status: 'collector_error', captured_at: null, attempted_at: new Date().toISOString(), source_url: TARGET_URL, rows: [], error: String(err) }, null, 2) + '\n', 'utf8');
   process.exit(1);
 });
