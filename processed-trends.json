@@ -596,6 +596,21 @@
       "trend": "rheinmetall news",
       "article_path": "articles/trends/2026-11-26_1258_rheinmetall-aktie-770-euro-kapitalmarkttag-cashflow.md",
       "processed_at": "2026-11-26T12:58:00+01:00"
+    },
+    {
+      "trend": "gold",
+      "article_path": "articles/trends/2026-11-30_0958_goldpreis-3656-dollar-monatsende-fed-dezember.md",
+      "processed_at": "2026-11-30T09:58:53+01:00"
+    },
+    {
+      "trend": "markus krebber",
+      "article_path": "articles/trends/2026-11-30_0958_markus-krebber-rwe-gasspeicher-545-prozent-winterrisiko.md",
+      "processed_at": "2026-11-30T09:58:53+01:00"
+    },
+    {
+      "trend": "delta air lines",
+      "article_path": "articles/trends/2026-11-30_0958_delta-air-lines-erdbeben-los-angeles-thanksgiving-betriebsrisiko.md",
+      "processed_at": "2026-11-30T09:58:53+01:00"
     }
   ]
 }
