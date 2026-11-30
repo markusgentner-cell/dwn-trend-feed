@@ -139,6 +139,13 @@
       "processed_at": "2026-11-30T08:20:07+01:00",
       "provider": "norisbank",
       "topic": "Girokonto-Kostenvergleich und öffentlich dokumentierte ING-Prämie zum Monatsende"
+    },
+    {
+      "gmail_message_id": "1a217906109031e2",
+      "article_path": "articles/affiliate/2026-11-30_0820_thalia-cyber-monday-spielzeug-preisvergleich.md",
+      "processed_at": "2026-11-30T08:20:07+01:00",
+      "provider": "Thalia",
+      "topic": "Cyber Monday Spielwarenpreisvergleich, UVP, Versandkosten und 30-Tage-Referenzpreis"
     }
   ]
 }
