@@ -1,13 +1,13 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-01T13:05:30.645Z",
+  "captured_at": "2026-12-01T13:35:29.670Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "köln 20.000+ arrow_upward 1.000 % vor 3 Stunden trending_up Aktiv ford köln ford köln news ford stellt produktion ein + 2 weitere",
+      "text": "trumps kryptowährung 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv trump kryptowährung",
       "links": []
     },
     {
@@ -15,19 +15,19 @@
       "links": []
     },
     {
-      "text": "trumps kryptowährung 2.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv trump kryptowährung",
+      "text": "ford köln news 2.000+ arrow_upward 500 % vor 3 Stunden trending_up Aktiv ford stellt produktion ein ford news + 1 weitere",
       "links": []
     },
     {
-      "text": "ishares 1.000+ arrow_upward 300 % vor 3 Stunden trending_up Aktiv",
+      "text": "fernwärme 1.000+ arrow_upward 500 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "wlfi 500+ arrow_upward 200 % vor 3 Stunden trending_up Aktiv",
+      "text": "wlfi 1.000+ arrow_upward 200 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "trending_upAktivköln20.000+ Suchanfragen·vor 3 Std.",
+      "text": "trending_upAktivtrumps kryptowährung2.000+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
@@ -35,15 +35,15 @@
       "links": []
     },
     {
-      "text": "trending_upAktivtrumps kryptowährung2.000+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivford köln news2.000+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivishares1.000+ Suchanfragen·vor 3 Std.",
+      "text": "trending_upAktivfernwärme1.000+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivwlfi500+ Suchanfragen·vor 3 Std.",
+      "text": "trending_upAktivwlfi1.000+ Suchanfragen·vor 3 Std.",
       "links": []
     }
   ],
@@ -61,5 +61,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n01.12.26, 14:05\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nköln\n\t\n20.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\nford köln\nford köln news\nford stellt produktion ein\n+ 2 weitere\n\t\n\n\n\t\nintica systems\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ntrumps kryptowährung\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\ntrump kryptowährung\n\t\n\n\n\t\nishares\n\t\n1.000+\narrow_upward\n300 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nwlfi\n\t\n500+\narrow_upward\n200 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–5 von 5\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n01.12.26, 14:35\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\ntrumps kryptowährung\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\ntrump kryptowährung\n\t\n\n\n\t\nintica systems\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nford köln news\n\t\n2.000+\narrow_upward\n500 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\nford stellt produktion ein\nford news\n+ 1 weitere\n\t\n\n\n\t\nfernwärme\n\t\n1.000+\narrow_upward\n500 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nwlfi\n\t\n1.000+\narrow_upward\n200 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–5 von 5\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
