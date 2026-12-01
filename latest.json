@@ -1,28 +1,11 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-01T20:06:22.130Z",
+  "captured_at": "2026-12-01T20:36:03.248Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
-  "rows": [
-    {
-      "text": "tagesschau.de express 1.000+ arrow_upward 100 % vor 40 Minuten trending_up Aktiv ford köln schließung",
-      "links": []
-    },
-    {
-      "text": "SWR swr marktcheck 500+ arrow_upward 500 % vor 40 Minuten trending_up Aktiv swr/marktcheck",
-      "links": []
-    },
-    {
-      "text": "tagesschau.detrending_upAktivexpress1.000+ Suchanfragen·vor 40 m",
-      "links": []
-    },
-    {
-      "text": "SWRtrending_upAktivswr marktcheck500+ Suchanfragen·vor 40 m",
-      "links": []
-    }
-  ],
+  "rows": [],
   "links": [
     {
       "text": "",
@@ -37,5 +20,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n01.12.26, 21:05\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\ntagesschau.de\n\t\nexpress\nlocation_onGroßes Interesse in Nordrhein-Westfalen\n\t\n1.000+\narrow_upward\n100 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\nford köln schließung\n\t\n\n\nSWR\n\t\nswr marktcheck\n\t\n500+\narrow_upward\n500 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\nswr/marktcheck\n\t\nZeilen pro Seite\n25\n1–2 von 2\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nKeine Trends entsprechen derzeit diesen Filtern\nÄndern Sie die Filter oder versuchen Sie es später noch einmal\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
