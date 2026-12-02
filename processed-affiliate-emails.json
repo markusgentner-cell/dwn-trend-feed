@@ -181,6 +181,20 @@
       "processed_at": "2026-12-02T07:50:00+01:00",
       "provider": "Hamburg Direct Bank",
       "topic": "Festgeld-Zinsanhebung bis 3,50 Prozent, Laufzeitvergleich und Kapitalbindung"
+    },
+    {
+      "gmail_message_id": "1a22ca20d25eaa66",
+      "article_path": "articles/affiliate/2026-12-02_0752_tagesgeld-1822direkt-bank-of-scotland-dezember.md",
+      "processed_at": "2026-12-02T07:52:00+01:00",
+      "provider": "1822direkt",
+      "topic": "Tagesgeldänderungen Dezember, Sonderzinsdauer und Jahresertrag"
+    },
+    {
+      "gmail_message_id": "1a22c4e7f742908d",
+      "article_path": "articles/affiliate/2026-12-02_0752_tagesgeld-1822direkt-bank-of-scotland-dezember.md",
+      "processed_at": "2026-12-02T07:52:00+01:00",
+      "provider": "Bank of Scotland",
+      "topic": "Tagesgeldänderungen Dezember, Sonderzinsdauer und Jahresertrag"
     }
   ]
 }
