@@ -1,89 +1,97 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-02T13:45:37.233Z",
+  "captured_at": "2026-12-02T14:15:50.418Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "brent 5.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
+      "text": "brent 5.000+ arrow_upward 1.000 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "deutz ag 1.000+ arrow_upward 500 % vor 3 Stunden trending_up Aktiv deutz-aktie",
+      "text": "braunschweig 2.000+ arrow_upward 300 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "stihl akku kettenschärfgerät 500+ arrow_upward 600 % vor 1 Stunde trending_up Aktiv",
+      "text": "deutz ag 2.000+ arrow_upward 400 % vor 3 Stunden trending_up Aktiv deutz-aktie",
       "links": []
     },
     {
-      "text": "ki-boom 500+ arrow_upward 300 % vor 1 Stunde trending_up Aktiv",
+      "text": "eeg novelle einspeisevergütung 500+ arrow_upward 1.000 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "aixtron 500+ arrow_upward 200 % vor 2 Stunden trending_up Aktiv",
+      "text": "weyhe 500+ arrow_upward 500 % vor 1 Stunde trending_up Aktiv",
       "links": []
     },
     {
-      "text": "weyhe 200+ arrow_upward 600 % vor 1 Stunde trending_up Aktiv",
+      "text": "ki-boom 500+ arrow_upward 200 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "eeg novelle einspeisevergütung 200+ arrow_upward 400 % vor 10 Minuten trending_up Aktiv",
+      "text": "aixtron 500+ arrow_upward 200 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "gebäudetyp e 200+ arrow_upward 200 % vor 1 Stunde trending_up Aktiv",
+      "text": "танкер 500+ arrow_upward 200 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "vogtlandmilch 200+ arrow_upward 300 % vor 20 Minuten trending_up Aktiv",
+      "text": "vogtlandmilch 200+ arrow_upward 500 % vor 50 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "dbb beamtenbund und tarifunion 200+ arrow_upward 300 % vor 10 Minuten trending_up Aktiv",
+      "text": "gebäudetyp e 200+ arrow_upward 200 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "trending_upAktivbrent5.000+ Suchanfragen·vor 2 Std.",
+      "text": "dbb beamtenbund und tarifunion 200+ arrow_upward 300 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "trending_upAktivdeutz ag1.000+ Suchanfragen·vor 3 Std.",
+      "text": "trending_upAktivbrent5.000+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivstihl akku kettenschärfgerät500+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivbraunschweig2.000+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivki-boom500+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivdeutz ag2.000+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivaixtron500+ Suchanfragen·vor 2 Std.",
+      "text": "trending_upAktiveeg novelle einspeisevergütung500+ Suchanfragen·vor 40 m",
       "links": []
     },
     {
-      "text": "trending_upAktivweyhe200+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivweyhe500+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktiveeg novelle einspeisevergütung200+ Suchanfragen·vor 10 m",
+      "text": "trending_upAktivki-boom500+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivgebäudetyp e200+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivaixtron500+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivvogtlandmilch200+ Suchanfragen·vor 20 m",
+      "text": "trending_upAktivтанкер500+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivdbb beamtenbund und tarifunion200+ Suchanfragen·vor 10 m",
+      "text": "trending_upAktivvogtlandmilch200+ Suchanfragen·vor 50 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivgebäudetyp e200+ Suchanfragen·vor 2 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivdbb beamtenbund und tarifunion200+ Suchanfragen·vor 40 m",
       "links": []
     }
   ],
@@ -101,5 +109,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n02.12.26, 14:45\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nbrent\n\t\n5.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndeutz ag\n\t\n1.000+\narrow_upward\n500 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\ndeutz-aktie\n\t\n\n\n\t\nstihl akku kettenschärfgerät\n\t\n500+\narrow_upward\n600 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nki-boom\n\t\n500+\narrow_upward\n300 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\naixtron\n\t\n500+\narrow_upward\n200 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nweyhe\n\t\n200+\narrow_upward\n600 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\neeg novelle einspeisevergütung\n\t\n200+\narrow_upward\n400 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngebäudetyp e\n\t\n200+\narrow_upward\n200 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nvogtlandmilch\n\t\n200+\narrow_upward\n300 %\n\t\nvor 20 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndbb beamtenbund und tarifunion\n\t\n200+\narrow_upward\n300 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–10 von 10\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n02.12.26, 15:15\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nbrent\n\t\n5.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nbraunschweig\n\t\n2.000+\narrow_upward\n300 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndeutz ag\n\t\n2.000+\narrow_upward\n400 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\ndeutz-aktie\n\t\n\n\n\t\neeg novelle einspeisevergütung\n\t\n500+\narrow_upward\n1.000 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nweyhe\n\t\n500+\narrow_upward\n500 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nki-boom\n\t\n500+\narrow_upward\n200 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\naixtron\n\t\n500+\narrow_upward\n200 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nтанкер\n\t\n500+\narrow_upward\n200 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nvogtlandmilch\n\t\n200+\narrow_upward\n500 %\n\t\nvor 50 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngebäudetyp e\n\t\n200+\narrow_upward\n200 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndbb beamtenbund und tarifunion\n\t\n200+\narrow_upward\n300 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–11 von 11\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
