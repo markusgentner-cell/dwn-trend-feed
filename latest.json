@@ -1,73 +1,7 @@
 {
-  "ok": true,
-  "status": "fresh",
-  "captured_at": "2026-12-02T17:20:30.307Z",
+  "ok": false,
+  "status": "collector_error",
+  "captured_at": "2026-12-02T17:47:47.380Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
-  "page_title": "Aktuelle Trends – Google Trends",
-  "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
-  "rows": [
-    {
-      "text": "trending_up eeg novelle einspeisevergütung 2.000+ arrow_upward 900 % vor 3 Stunden trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "T-Online vogtlandmilch 1.000+ arrow_upward 500 % vor 4 Stunden trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "Hamburger Abendblatt airbus a321 1.000+ arrow_upward 700 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "DIE ZEIT raumfahrt 500+ arrow_upward 900 % vor 30 Minuten trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "Merkur notgroschen 500+ arrow_upward 400 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "WELT biontech 500+ arrow_upward 300 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "trending_uptrending_upAktiveeg novelle einspeisevergütung2.000+ Suchanfragen·vor 3 Std.",
-      "links": []
-    },
-    {
-      "text": "T-Onlinetrending_upAktivvogtlandmilch1.000+ Suchanfragen·vor 4 Std.",
-      "links": []
-    },
-    {
-      "text": "Hamburger Abendblatttrending_upAktivairbus a3211.000+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "DIE ZEITtrending_upAktivraumfahrt500+ Suchanfragen·vor 30 m",
-      "links": []
-    },
-    {
-      "text": "Merkurtrending_upAktivnotgroschen500+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "WELTtrending_upAktivbiontech500+ Suchanfragen·vor 1 Std.",
-      "links": []
-    }
-  ],
-  "links": [
-    {
-      "text": "",
-      "href": "https://trends.google.de/home"
-    },
-    {
-      "text": "Trends",
-      "href": "https://trends.google.de/home"
-    },
-    {
-      "text": "Anmelden",
-      "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
-    }
-  ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n02.12.26, 18:19\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\ntrending_up\n\t\neeg novelle einspeisevergütung\n\t\n2.000+\narrow_upward\n900 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\nT-Online\n\t\nvogtlandmilch\n\t\n1.000+\narrow_upward\n500 %\n\t\nvor 4 Stunden\ntrending_up\nAktiv\n\t\t\n\n\nHamburger Abendblatt\n\t\nairbus a321\n\t\n1.000+\narrow_upward\n700 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\nDIE ZEIT\n\t\nraumfahrt\n\t\n500+\narrow_upward\n900 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\n\n\nMerkur\n\t\nnotgroschen\n\t\n500+\narrow_upward\n400 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\nWELT\n\t\nbiontech\n\t\n500+\narrow_upward\n300 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "error": "TimeoutError: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume\", waiting until \"domcontentloaded\"\u001b[22m\n"
 }
