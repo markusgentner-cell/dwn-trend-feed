@@ -1,21 +1,25 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-02T06:45:47.479Z",
+  "captured_at": "2026-12-02T07:15:48.417Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "warren buffett berkshire hathaway 2.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv astrid menks charlie munger omaha",
+      "text": "warren buffett berkshire hathaway 5.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv astrid menks charlie munger omaha",
       "links": []
     },
     {
-      "text": "tarifvertrag 2.000+ arrow_upward 1.000 % vor 3 Stunden trending_up Aktiv",
+      "text": "gasspeicher füllstand 2.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
       "links": []
     },
     {
-      "text": "gasspeicher füllstand 1.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
+      "text": "rheinmetall 1.000+ arrow_upward 300 % vor 50 Minuten trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "oliver blume 500+ arrow_upward 400 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
@@ -23,43 +27,47 @@
       "links": []
     },
     {
-      "text": "oliver blume 500+ arrow_upward 400 % vor 2 Stunden trending_up Aktiv",
+      "text": "goldpreis prognose 500+ arrow_upward 600 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "rheinmetall 500+ arrow_upward 200 % vor 20 Minuten trending_up Aktiv",
+      "text": "warren buffett tot 500+ arrow_upward 100 % vor 3 Stunden trending_up Aktiv warten buffet warren",
       "links": []
     },
     {
-      "text": "goldpreis prognose 500+ arrow_upward 500 % vor 2 Stunden trending_up Aktiv",
+      "text": "photovoltaik 200+ arrow_upward 300 % vor 1 Stunde trending_up Aktiv",
       "links": []
     },
     {
-      "text": "warren buffett tot 200+ arrow_upward 100 % vor 2 Stunden trending_up Aktiv warten buffet warren",
+      "text": "abgeordneter 100+ arrow_upward 300 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "photovoltaik 100+ arrow_upward 300 % vor 30 Minuten trending_up Aktiv",
+      "text": "dro 100+ arrow_upward 100 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "сжиженный природный газ 100+ arrow_upward 200 % vor 10 Minuten trending_up Aktiv",
+      "text": "koç holding 100+ arrow_upward 100 % vor 20 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "dro 100+ arrow_upward 75 % vor 10 Minuten trending_up Aktiv",
+      "text": "сжиженный природный газ 100+ arrow_upward 200 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "trending_upAktivwarren buffett berkshire hathaway2.000+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivwarren buffett berkshire hathaway5.000+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivtarifvertrag2.000+ Suchanfragen·vor 3 Std.",
+      "text": "trending_upAktivgasspeicher füllstand2.000+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivgasspeicher füllstand1.000+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivrheinmetall1.000+ Suchanfragen·vor 50 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivoliver blume500+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
@@ -67,31 +75,31 @@
       "links": []
     },
     {
-      "text": "trending_upAktivoliver blume500+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivrheinmetall500+ Suchanfragen·vor 20 m",
-      "links": []
-    },
-    {
       "text": "trending_upAktivgoldpreis prognose500+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivwarren buffett tot200+ Suchanfragen·vor 2 Std.",
+      "text": "trending_upAktivwarren buffett tot500+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivphotovoltaik100+ Suchanfragen·vor 30 m",
+      "text": "trending_upAktivphotovoltaik200+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivсжиженный природный газ100+ Suchanfragen·vor 10 m",
+      "text": "trending_upAktivabgeordneter100+ Suchanfragen·vor 40 m",
       "links": []
     },
     {
-      "text": "trending_upAktivdro100+ Suchanfragen·vor 10 m",
+      "text": "trending_upAktivdro100+ Suchanfragen·vor 40 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivkoç holding100+ Suchanfragen·vor 20 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivсжиженный природный газ100+ Suchanfragen·vor 40 m",
       "links": []
     }
   ],
@@ -109,5 +117,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n02.12.26, 07:45\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nwarren buffett berkshire hathaway\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\nastrid menks\ncharlie munger\nomaha\n\t\n\n\n\t\ntarifvertrag\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngasspeicher füllstand\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\ncanakkale brücke\n\t\n500+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\noliver blume\n\t\n500+\narrow_upward\n400 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nrheinmetall\n\t\n500+\narrow_upward\n200 %\n\t\nvor 20 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngoldpreis prognose\n\t\n500+\narrow_upward\n500 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nwarren buffett tot\n\t\n200+\narrow_upward\n100 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\nwarten buffet\nwarren\n\t\n\n\n\t\nphotovoltaik\n\t\n100+\narrow_upward\n300 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nсжиженный природный газ\n\t\n100+\narrow_upward\n200 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndro\n\t\n100+\narrow_upward\n75 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–11 von 11\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n02.12.26, 08:15\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nwarren buffett berkshire hathaway\n\t\n5.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\nastrid menks\ncharlie munger\nomaha\n\t\n\n\n\t\ngasspeicher füllstand\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nrheinmetall\n\t\n1.000+\narrow_upward\n300 %\n\t\nvor 50 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\noliver blume\n\t\n500+\narrow_upward\n400 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ncanakkale brücke\n\t\n500+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngoldpreis prognose\n\t\n500+\narrow_upward\n600 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nwarren buffett tot\n\t\n500+\narrow_upward\n100 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\nwarten buffet\nwarren\n\t\n\n\n\t\nphotovoltaik\n\t\n200+\narrow_upward\n300 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nabgeordneter\n\t\n100+\narrow_upward\n300 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndro\n\t\n100+\narrow_upward\n100 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nkoç holding\n\t\n100+\narrow_upward\n100 %\n\t\nvor 20 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nсжиженный природный газ\n\t\n100+\narrow_upward\n200 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–12 von 12\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
