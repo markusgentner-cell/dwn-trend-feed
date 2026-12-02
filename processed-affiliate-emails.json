@@ -167,6 +167,13 @@
       "processed_at": "2026-11-30T15:14:03+01:00",
       "provider": "TARGOBANK",
       "topic": "Zinsanpassung Tagesgeld und Festgeld, gestaffelte Fälligkeiten und Kapitalbindung"
+    },
+    {
+      "gmail_message_id": "1a230df812df7316",
+      "article_path": "articles/affiliate/2026-12-02_0748_norisbank-girokonto-ohne-mindestgeldeingang.md",
+      "processed_at": "2026-12-02T07:48:00+01:00",
+      "provider": "norisbank",
+      "topic": "Kostenlose Kontoführung ohne Mindestgeldeingang ab Dezember, Bestandskunden ab Januar und Gesamtkosten"
     }
   ]
 }
