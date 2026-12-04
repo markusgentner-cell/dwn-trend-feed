@@ -1,58 +1,16 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-03T18:30:19.487Z",
+  "captured_at": "2026-12-04T05:52:17.428Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "deutsche rentenversicherung 2.000+ arrow_upward 300 % vor 4 Stunden trending_up Aktiv",
-      "links": []
+      "text": "dunkelflaute\n1.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "strombörse 1.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "wall street 1.000+ arrow_upward 900 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "strategy inc 500+ arrow_upward 300 % vor 2 Stunden trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "kölln 500+ arrow_upward 300 % vor 2 Stunden trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "daimler truck 200+ arrow_upward 400 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivdeutsche rentenversicherung2.000+ Suchanfragen·vor 4 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivstrombörse1.000+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivwall street1.000+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivstrategy inc500+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivkölln500+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivdaimler truck200+ Suchanfragen·vor 1 Std.",
-      "links": []
+      "text": "coinbase\n200+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -65,9 +23,45 @@
       "href": "https://trends.google.de/home"
     },
     {
+      "text": "",
+      "href": "https://www.google.com/intl/de/about/products"
+    },
+    {
       "text": "Anmelden",
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
+    },
+    {
+      "text": "",
+      "href": "https://trends.withgoogle.com/de/year-in-search/2025/de/"
+    },
+    {
+      "text": "",
+      "href": "https://support.google.com/trends?hl=de"
+    },
+    {
+      "text": "Datenschutz",
+      "href": "https://policies.google.com/privacy?hl=de"
+    },
+    {
+      "text": "Nutzungsbedingungen",
+      "href": "https://policies.google.com/terms?hl=de"
+    },
+    {
+      "text": "Feedback geben",
+      "href": ""
+    },
+    {
+      "text": "Info",
+      "href": "https://about.google/?hl=de"
+    },
+    {
+      "text": "help\nHilfe",
+      "href": "https://support.google.com/trends?hl=de"
+    },
+    {
+      "text": "",
+      "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n03.12.26, 19:30\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\ndeutsche rentenversicherung\n\t\n2.000+\narrow_upward\n300 %\n\t\nvor 4 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nstrombörse\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nwall street\n\t\n1.000+\narrow_upward\n900 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nstrategy inc\n\t\n500+\narrow_upward\n300 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nkölln\n\t\n500+\narrow_upward\n300 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ndaimler truck\n\t\n200+\narrow_upward\n400 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n04.12.26, 06:52\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\ndunkelflaute\n1.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\ncoinbase\n200+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–2 von 2\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
