@@ -1,3 +1,11 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "gmail_message_id": "1a2408987dd29ea1",
+      "article_path": "articles/affiliate/2026-12-02_0752_tagesgeld-1822direkt-bank-of-scotland-dezember.md",
+      "reason": "Öffentliche Anbieter-FAQ bestätigt 3,25 % Willkommenszins statt 3,00 %; Beispiel für 10.000 Euro bei zwölf Monaten auf 325 Euro brutto aktualisieren. Prämienfrist wegen widersprüchlicher FAQ-Datumsangaben weiterhin nicht als gesichert darstellen.",
+      "source": "https://www.bankofscotland.de/service-und-kontakt/faq/sparen-faq?=undefined",
+      "requested_at": "2026-12-07T07:36:00+01:00"
+    }
+  ]
 }
