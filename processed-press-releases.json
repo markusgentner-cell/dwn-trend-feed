@@ -557,6 +557,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_1058_niedriglohn-mindestlohn-2027-gastgewerbe.md",
       "processed_at": "2026-12-07T10:58:22+01:00"
+    },
+    {
+      "gmail_message_id": "1a23ab8dddfa4b89",
+      "subject": "29 % der Überschuldeten hatten 2025 Schulden bei Onlinehändlern / Jüngere Menschen und Frauen sind anteilig stärker betroffen",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-07_1207_onlinehandel-schulden-kleinkredite.md",
+      "processed_at": "2026-12-07T12:07:29+01:00"
     }
   ]
 }
