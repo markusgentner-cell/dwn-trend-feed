@@ -564,6 +564,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_1207_onlinehandel-schulden-kleinkredite.md",
       "processed_at": "2026-12-07T12:07:29+01:00"
+    },
+    {
+      "gmail_message_id": "1a23fdf1f945a108",
+      "subject": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren...",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-07_1301_strommix-kohle-wind-solar-grosshandelspreise.md",
+      "processed_at": "2026-12-07T13:01:12+01:00"
     }
   ]
 }
