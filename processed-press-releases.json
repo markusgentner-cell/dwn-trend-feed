@@ -536,6 +536,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_0806_kfw-effizienzhaus-55-foerderstopp-wohnungsbau.md",
       "processed_at": "2026-12-07T08:06:25+01:00"
+    },
+    {
+      "gmail_message_id": "1a2456efa8640e34",
+      "subject": "IW-Pressemitteilung: Konjunkturprognose – 2027 nur noch ein Prozent Wachstum",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-07_0901_iw-staatsdefizit-2027-wachstum.md",
+      "processed_at": "2026-12-07T09:01:29+01:00"
     }
   ]
 }
