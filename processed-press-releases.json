@@ -578,6 +578,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_1358_ki-unternehmensgruendung-kfw-gruendungsmonitor.md",
       "processed_at": "2026-12-07T13:58:19+01:00"
+    },
+    {
+      "gmail_message_id": "1a236caffdb70ca7",
+      "subject": "VDI Ingenieurmonitor: Innovationsstark und trotzdem Jobverluste -Deutschlands führende Innovationsregionen unter Druck",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-07_1506_ingenieurjobs-innovationsregionen-autoindustrie.md",
+      "processed_at": "2026-12-07T15:06:15+01:00"
     }
   ]
 }
