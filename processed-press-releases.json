@@ -543,6 +543,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_0901_iw-staatsdefizit-2027-wachstum.md",
       "processed_at": "2026-12-07T09:01:29+01:00"
+    },
+    {
+      "gmail_message_id": "1a24f5278a42a8d0",
+      "subject": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 %...",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-07_1003_industrieauftraege-oktober-inlandsnachfrage.md",
+      "processed_at": "2026-12-07T10:03:10+01:00"
     }
   ]
 }
