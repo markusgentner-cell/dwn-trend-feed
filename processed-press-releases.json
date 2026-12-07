@@ -571,6 +571,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_1301_strommix-kohle-wind-solar-grosshandelspreise.md",
       "processed_at": "2026-12-07T13:01:12+01:00"
+    },
+    {
+      "gmail_message_id": "1a24fbd3d29e936d",
+      "subject": "KfW Research: Fast die Hälfte der Gründenden nutzt künstliche Intelligenz",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-07_1358_ki-unternehmensgruendung-kfw-gruendungsmonitor.md",
+      "processed_at": "2026-12-07T13:58:19+01:00"
     }
   ]
 }
