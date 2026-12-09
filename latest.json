@@ -1,28 +1,37 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-08T16:35:35.541Z",
+  "captured_at": "2026-12-09T18:52:38.706Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "anthropic\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "gas\n10.000+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "robert habeck atomausstieg\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "stromausfall bernau\n5.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nbernau\nstromausfall aktuell"
     },
     {
-      "text": "eeg 2027\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "fed zinsentscheidung\n2.000+\narrow_upward\n1.000 %\nvor 30 Minuten\ntrending_up\nAktiv\nzinsentscheidung fed\nfed zinsentscheid heute"
     },
     {
-      "text": "klaus rosenfeld\n500+\narrow_upward\n700 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "energiewende\n2.000+\narrow_upward\n900 %\nvor 3 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "bundesverfassungsgericht\n500+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "brüssel\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "volkswagen financial services\n200+\narrow_upward\n100 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "spielzeughersteller\n1.000+\narrow_upward\n500 %\nvor 3 Stunden\ntrending_up\nAktiv"
+    },
+    {
+      "text": "como\n200+\narrow_upward\n400 %\nvor 40 Minuten\ntrending_up\nAktiv"
+    },
+    {
+      "text": "digitaler euro\n200+\narrow_upward\n200 %\nvor 30 Minuten\ntrending_up\nAktiv"
+    },
+    {
+      "text": "ftse all-world\n100+\narrow_upward\n200 %\nvor 20 Minuten\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -44,7 +53,7 @@
     },
     {
       "text": "",
-      "href": "https://trends.withgoogle.com/de/year-in-search/2025/de/"
+      "href": "https://trends.withgoogle.com/de/year-in-search/2026/de/"
     },
     {
       "text": "",
@@ -75,5 +84,5 @@
       "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n08.12.26, 17:35\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nanthropic\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv\nrobert habeck atomausstieg\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv\neeg 2027\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nklaus rosenfeld\n500+\narrow_upward\n700 %\nvor 1 Stunde\ntrending_up\nAktiv\nbundesverfassungsgericht\n500+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv\nvolkswagen financial services\n200+\narrow_upward\n100 %\nvor 1 Stunde\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n09.12.26, 19:52\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\ngas\n10.000+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv\nstromausfall bernau\n5.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nbernau\nstromausfall aktuell\nfed zinsentscheidung\n2.000+\narrow_upward\n1.000 %\nvor 30 Minuten\ntrending_up\nAktiv\nzinsentscheidung fed\nfed zinsentscheid heute\nenergiewende\n2.000+\narrow_upward\n900 %\nvor 3 Stunden\ntrending_up\nAktiv\nbrüssel\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nspielzeughersteller\n1.000+\narrow_upward\n500 %\nvor 3 Stunden\ntrending_up\nAktiv\ncomo\n200+\narrow_upward\n400 %\nvor 40 Minuten\ntrending_up\nAktiv\ndigitaler euro\n200+\narrow_upward\n200 %\nvor 30 Minuten\ntrending_up\nAktiv\nftse all-world\n100+\narrow_upward\n200 %\nvor 20 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–9 von 9\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
