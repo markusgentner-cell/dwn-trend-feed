@@ -585,6 +585,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-07_1506_ingenieurjobs-innovationsregionen-autoindustrie.md",
       "processed_at": "2026-12-07T15:06:15+01:00"
+    },
+    {
+      "gmail_message_id": "1a23ab8e19b35d65",
+      "subject": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher...",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-09_1007_pflegeheime-personal-refinanzierung-ost-west.md",
+      "processed_at": "2026-12-09T10:07:16+01:00"
     }
   ]
 }
