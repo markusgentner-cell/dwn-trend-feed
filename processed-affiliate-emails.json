@@ -195,6 +195,41 @@
       "processed_at": "2026-12-02T07:52:00+01:00",
       "provider": "Bank of Scotland",
       "topic": "Tagesgeldänderungen Dezember, Sonderzinsdauer und Jahresertrag"
+    },
+    {
+      "gmail_message_id": "1a0aec223e769c15",
+      "article_path": "articles/affiliate/2026-12-09_0959_mietkaution-raten-kautionskonto-buergschaft.md",
+      "processed_at": "2026-12-09T09:59:31+01:00",
+      "provider": "DMK Deutsche Mietkaution",
+      "topic": "Mietkaution beim Umzug, gesetzliche Ratenzahlung, Kautionskonto und Bürgschaftskosten"
+    },
+    {
+      "gmail_message_id": "1a250a9137622d71",
+      "article_path": "articles/affiliate/2026-12-09_0959_jahresabschluss-2026-ki-buchhaltung-gmbh-ug.md",
+      "processed_at": "2026-12-09T09:59:31+01:00",
+      "provider": "mika",
+      "topic": "Jahresabschluss 2026 für GmbH und UG, Offenlegungsfrist, KI-Automatisierung und fachliche Kontrolle"
+    },
+    {
+      "gmail_message_id": "1a23135a4714a55b",
+      "article_path": "articles/affiliate/2026-12-09_1008_altersvorsorgedepot-2027-selbststaendige-familien.md",
+      "processed_at": "2026-12-09T10:08:39+01:00",
+      "provider": "financeAds",
+      "topic": "Altersvorsorgedepot 2027: neu förderberechtigte Selbstständige, Familien und Zulagenbeispiele"
+    },
+    {
+      "gmail_message_id": "1a2504e2d0e95d34",
+      "article_path": "articles/affiliate/2026-12-09_1008_autofinanzierung-autokredit-ratenkredit-gesamtkosten.md",
+      "processed_at": "2026-12-09T10:08:39+01:00",
+      "provider": "Bank of Scotland",
+      "topic": "Zweckgebundener Autokredit versus freier Ratenkredit, Sicherheiten, Kaufpreis und Finanzierungskosten"
+    },
+    {
+      "gmail_message_id": "1a2411d1247af453",
+      "article_path": "articles/affiliate/2026-12-09_1008_weihnachtsgeschaeft-2026-einzelhandel-kaufkraft.md",
+      "processed_at": "2026-12-09T10:08:39+01:00",
+      "provider": "Thalia",
+      "topic": "Weihnachtsgeschäft 2026: Händlerumfrage Dezember, Kaufkraft, Onlineumsatz und Rabattmarge"
     }
   ]
 }
