@@ -1,57 +1,41 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-10T16:07:43.105Z",
+  "captured_at": "2026-12-10T16:37:38.127Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "einspeisevergütung 2.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
+      "text": "tagesschau.de einspeisevergütung 5.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv erneuerbare-energien-gesetz eeg-reform",
       "links": []
     },
     {
-      "text": "erneuerbare-energien-gesetz 2.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv eeg-reform",
+      "text": "FAZ quantencomputer 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "quantencomputer 1.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
+      "text": "Eichsfelder Tageblatt tegut location_onGroßes Interesse in Hessen 1.000+ arrow_upward 200 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "vw bank 1.000+ arrow_upward 200 % vor 3 Stunden trending_up Aktiv",
+      "text": "Business Insider Polska chiny 200+ arrow_upward 200 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "tegut 500+ arrow_upward 200 % vor 1 Stunde trending_up Aktiv",
+      "text": "tagesschau.detrending_upAktiveinspeisevergütung5.000+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
-      "text": "chiny 200+ arrow_upward 200 % vor 1 Stunde trending_up Aktiv",
+      "text": "FAZtrending_upAktivquantencomputer2.000+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktiveinspeisevergütung2.000+ Suchanfragen·vor 1 Std.",
+      "text": "Eichsfelder Tageblatttrending_upAktivtegut1.000+ Suchanfragen·vor 2 Std.location_onGroßes Interesse in Hessen",
       "links": []
     },
     {
-      "text": "trending_upAktiverneuerbare-energien-gesetz2.000+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivquantencomputer1.000+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivvw bank1.000+ Suchanfragen·vor 3 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivtegut500+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivchiny200+ Suchanfragen·vor 1 Std.",
+      "text": "Business Insider Polskatrending_upAktivchiny200+ Suchanfragen·vor 2 Std.",
       "links": []
     }
   ],
@@ -69,5 +53,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n10.12.26, 17:07\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\neinspeisevergütung\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nerneuerbare-energien-gesetz\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\neeg-reform\n\t\n\n\n\t\nquantencomputer\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nvw bank\n\t\n1.000+\narrow_upward\n200 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ntegut\n\t\n500+\narrow_upward\n200 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nchiny\n\t\n200+\narrow_upward\n200 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n10.12.26, 17:37\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\ntagesschau.de\n\t\neinspeisevergütung\n\t\n5.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\nerneuerbare-energien-gesetz\neeg-reform\n\t\n\n\nFAZ\n\t\nquantencomputer\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\nEichsfelder Tageblatt\n\t\ntegut\nlocation_onGroßes Interesse in Hessen\n\t\n1.000+\narrow_upward\n200 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\nBusiness Insider Polska\n\t\nchiny\n\t\n200+\narrow_upward\n200 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–4 von 4\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
