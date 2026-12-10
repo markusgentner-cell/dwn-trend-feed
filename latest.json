@@ -1,41 +1,25 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-10T07:38:11.572Z",
+  "captured_at": "2026-12-10T08:07:47.976Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "newsbit | krypto news 500+ arrow_upward 300 % vor 2 Stunden trending_up Aktiv",
+      "text": "newsbit | krypto news 500+ arrow_upward 300 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "10 200+ arrow_upward 400 % vor 1 Stunde trending_up Aktiv",
+      "text": "tierwohl 200+ arrow_upward 300 % vor 1 Stunde trending_up Aktiv",
       "links": []
     },
     {
-      "text": "tierwohl 200+ arrow_upward 400 % vor 1 Stunde trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "michael diederich 100+ arrow_upward 100 % vor 10 Minuten trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivnewsbit | krypto news500+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktiv10200+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivnewsbit | krypto news500+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
       "text": "trending_upAktivtierwohl200+ Suchanfragen·vor 1 Std.",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivmichael diederich100+ Suchanfragen·vor 10 m",
       "links": []
     }
   ],
@@ -53,5 +37,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n10.12.26, 08:37\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nnewsbit | krypto news\n\t\n500+\narrow_upward\n300 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\n10\n\t\n200+\narrow_upward\n400 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\ntierwohl\n\t\n200+\narrow_upward\n400 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nmichael diederich\n\t\n100+\narrow_upward\n100 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–4 von 4\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n10.12.26, 09:07\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nnewsbit | krypto news\n\t\n500+\narrow_upward\n300 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ntierwohl\n\t\n200+\narrow_upward\n300 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–2 von 2\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
