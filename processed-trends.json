@@ -626,6 +626,21 @@
       "trend": "transnetbw",
       "article_path": "articles/trends/2026-12-01_1100_transnetbw-stromsparaufruf-1-dezember.md",
       "processed_at": "2026-12-01T11:00:00+01:00"
+    },
+    {
+      "trend": "newsbit | krypto news",
+      "article_path": "articles/trends/2026-12-10_0915_bitcoin-fed-zinserhoehung-kryptomarkt-dezember.md",
+      "processed_at": "2026-12-10T09:15:29+01:00"
+    },
+    {
+      "trend": "tierwohl",
+      "article_path": "articles/trends/2026-12-10_0915_tierwohl-stallumbau-landwirtschaft-investitionen.md",
+      "processed_at": "2026-12-10T09:15:29+01:00"
+    },
+    {
+      "trend": "michael diederich",
+      "article_path": "articles/trends/2026-12-10_0915_michael-diederich-deutsche-bank-deutschland-vorstand.md",
+      "processed_at": "2026-12-10T09:15:29+01:00"
     }
   ]
 }
