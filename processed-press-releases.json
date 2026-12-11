@@ -592,6 +592,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-09_1007_pflegeheime-personal-refinanzierung-ost-west.md",
       "processed_at": "2026-12-09T10:07:16+01:00"
+    },
+    {
+      "gmail_message_id": "1a25ec5df25abdaa",
+      "subject": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0...",
+      "status": "rejected",
+      "reason": "Thematische Doppelung: DWN berichtete bereits am 10.12.2026 unter „Deutsches Handwerk schwächelt: Nur eine Gewerbegruppe legt zu“ über dieselben Quartalszahlen. https://deutsche-wirtschafts-nachrichten.de/wirtschaft",
+      "reviewed_at": "2026-12-11T08:02:21+01:00"
     }
   ]
 }
