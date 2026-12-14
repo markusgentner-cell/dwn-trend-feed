@@ -606,6 +606,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-11_0835_baugesetzbuch-novelle-wohnungsbau-investoren.md",
       "processed_at": "2026-12-11T08:35:24+01:00"
+    },
+    {
+      "gmail_message_id": "1a26e8732fb50a98",
+      "subject": "IW-Pressemitteilung: Investitionen - Hamburg und Bayern vorn, Saarland Schlusslicht",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-14_0930_iw-investitionen-hamburg-bayern-saarland.md",
+      "processed_at": "2026-12-14T09:30:00+01:00"
     }
   ]
 }
