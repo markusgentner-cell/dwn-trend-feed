@@ -641,6 +641,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-14_1258_unternehmensinsolvenzen-september-logistik-glaeubiger.md",
       "processed_at": "2026-12-14T12:58:22+01:00"
+    },
+    {
+      "gmail_message_id": "1a25ec5de1bde4e9",
+      "subject": "Jeder sechste Haushalt nutzt smarte Energiemanagement-Systeme",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-14_1406_smartes-energiemanagement-smart-meter-stromtarife.md",
+      "processed_at": "2026-12-14T14:06:06+01:00"
     }
   ]
 }
