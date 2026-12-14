@@ -3,7 +3,7 @@ name: Update latest Google Trends
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,22,37,52 3-16 * * *"
+    - cron: "9,24,39,54 3-16 * * *"
   push:
     branches:
       - main
@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: update-latest-trends
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   update:
