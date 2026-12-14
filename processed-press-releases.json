@@ -620,6 +620,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-14_1000_rwi-investitionsflaute-unternehmen-konjunktur.md",
       "processed_at": "2026-12-14T10:00:00+01:00"
+    },
+    {
+      "gmail_message_id": "1a2642a886821f0f",
+      "subject": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-14_1100_klaerschlamm-phosphor-recycling-abwassergebuehren.md",
+      "processed_at": "2026-12-14T11:00:18+01:00"
     }
   ]
 }
