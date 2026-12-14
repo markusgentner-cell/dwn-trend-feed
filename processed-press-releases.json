@@ -613,6 +613,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-14_0930_iw-investitionen-hamburg-bayern-saarland.md",
       "processed_at": "2026-12-14T09:30:00+01:00"
+    },
+    {
+      "gmail_message_id": "1a25f150402131f8",
+      "subject": "RWI-Konjunkturbericht: Deutsche Konjunktur fasst keinen Tritt – Erholung erreicht nur wenige Branchen",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-14_1000_rwi-investitionsflaute-unternehmen-konjunktur.md",
+      "processed_at": "2026-12-14T10:00:00+01:00"
     }
   ]
 }
