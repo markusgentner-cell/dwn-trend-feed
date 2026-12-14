@@ -651,6 +651,11 @@
       "trend": "newsbit | krypto news",
       "article_path": "articles/trends/2026-12-11_0803_bitcoin-us-inflation-etf-abfluesse-kursrueckgang.md",
       "processed_at": "2026-12-11T08:03:30+01:00"
+    },
+    {
+      "trend": "neue banknoten euro",
+      "article_path": "articles/trends/2026-12-14_1029_neue-euro-banknoten-ezb-designentscheidung.md",
+      "processed_at": "2026-12-14T10:29:00+01:00"
     }
   ]
 }
