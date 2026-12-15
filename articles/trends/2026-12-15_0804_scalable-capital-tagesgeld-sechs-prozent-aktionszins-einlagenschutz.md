@@ -1,63 +1,73 @@
-# Scalable Capital soll sechs Prozent Tagesgeld bieten: Wie viel der Aktionszins wirklich bringt
+# Scalable Capital zahlt ab Januar sechs Prozent aufs Tagesgeld: So viel bringt der Aktionszins
 
-Der Wettbewerb um Sparguthaben verschärft sich. Medien berichten über eine neue Zinsaktion von Scalable Capital zum Jahreswechsel. Die Höhe der Einlage und die kurze Laufzeit begrenzen jedoch den möglichen Ertrag. Die vollständigen Aktionsbedingungen sind noch nicht verifiziert.
+Scalable Capital erhöht zum 1. Januar 2027 die Zinsen für Tagesgeld. Neukunden erhalten zwei Monate lang sechs Prozent pro Jahr auf bis zu 10.000 Euro. Auch Bestandskunden profitieren von einer Zinserhöhung. Wie viel Geld die Aktion tatsächlich einbringt und worauf Sparer achten sollten.
 
 **Metadaten:** 15.12.2026 | Wirtschaft und Finanzen | Google-Trend: scalable capital tagesgeld | Redaktion: DWN
 
-## Sechs Prozent gelten laut Medienberichten nur befristet
+## Scalable Capital bestätigt sechs Prozent Tagesgeldzins ab Januar
 
-Das <a href="https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/sparcheck-scalable-capital-bietet-sechs-prozent-aufs-tagesgeld-lohnt-sich-das/100277669.html" target="_blank" rel="noopener nofollow">Handelsblatt</a> berichtet am 15. Dezember, Scalable Capital werde neuen Kunden vom 1. Januar bis zum 1. März 2027 sechs Prozent Jahreszins auf Tagesgeld bis 10.000 Euro zahlen. Auch die Wirtschaftswoche und Business Insider berichten über diesen Zeitraum. Der reguläre variable Satz soll demnach zum Jahreswechsel auf 2,85 Prozent steigen.
+Die Scalable Capital Bank hat ihre Neujahrsaktion offiziell angekündigt. Auf der <a href="https://de.scalable.capital/lp/tagesgeld" target="_blank" rel="noopener nofollow">Aktionsseite für das Tagesgeld</a> nennt die Bank einen Sonderzins von sechs Prozent pro Jahr. Er gilt für Neukunden auf Guthaben bis 10.000 Euro im Zeitraum vom 1. Januar bis zum 1. März 2027. Wer bereits jetzt ein Konto eröffnet und die Voraussetzungen erfüllt, kann den Aktionszins ab Januar automatisch erhalten.
 
-Eine frühe Meldung der Bild-Zeitung nennt den 15. Dezember als Beginn der Kontoeröffnung für Neukunden und rechnet teilweise mit einer längeren Zinsdauer. Die Berichte sind hinsichtlich des Beginns der Verzinsung nicht vollständig deckungsgleich. In der abrufbaren <a href="https://de.scalable.capital/tagesgeld" target="_blank" rel="noopener nofollow">Produktbeschreibung von Scalable Capital</a> lässt sich die Aktion noch nicht verbindlich nachvollziehen. Für den Vertrag sind die endgültigen Teilnahmebedingungen entscheidend; die nachfolgenden Zahlen sind deshalb Modellrechnungen, keine garantierten Erträge.
+Seit dem 15. Dezember 2026 können sich Neukunden das Angebot sichern. Auch neue Kinderkonten profitieren von der Aktion, wie Scalable auf seiner <a href="https://de.scalable.capital/kinderkonto" target="_blank" rel="noopener nofollow">Produktseite für Kinderkonten</a> bestätigt.
+
+Gleichzeitig hebt die Bank den regulären Tagesgeldzins zum Jahreswechsel von 2,60 auf 2,85 Prozent pro Jahr an. Dieser variable Zinssatz gilt ab Januar auch für Guthaben oberhalb der Aktionsgrenze und nach Ende der Sonderverzinsung. Damit profitieren auch Bestandskunden von der Erhöhung, erhalten aber nicht automatisch den Neukundenbonus. Eine Mindesteinlage gibt es nicht. Das Guthaben bleibt verfügbar; die Bank berechnet die Zinsen täglich und schreibt sie monatlich gut.
 
 ## Was 10.000 Euro in zwei Monaten abwerfen
 
-Sechs Prozent pro Jahr ergeben bei 10.000 Euro rechnerisch 600 Euro für zwölf Monate. Bei einer beispielhaften Verzinsung über 60 Tage und einer Berechnungsbasis von 365 Tagen wären es vor Steuern rund 98,63 Euro. Bei 5.000 Euro halbiert sich der Betrag auf rund 49,32 Euro.
+Sechs Prozent Jahreszins entsprechen bei einer Einlage von 10.000 Euro rechnerisch 600 Euro für ein volles Jahr. Die Sonderverzinsung läuft jedoch nur rund zwei Monate. Bei einer beispielhaften Verzinsung über 60 Tage und einem Berechnungsjahr von 365 Tagen ergeben sich folgende Bruttozinserträge:
 
-Ein regulärer Jahreszins von 2,85 Prozent würde bei 10.000 Euro für denselben Zeitraum etwa 46,85 Euro ergeben. Der rechnerische Aktionsvorteil liegt folglich bei knapp 52 Euro. Die tatsächliche Gutschrift kann unter anderem von der exakten Zinsperiode, dem Kontostand, der Berechnungsmethode und der untermonatigen Einzahlung abhängen. Ein möglicher kleiner Zinseszinseffekt ist hier nicht eingerechnet.
+- 1.000 Euro Einlage: 9,86 Euro
+- 5.000 Euro Einlage: 49,32 Euro
+- 10.000 Euro Einlage: 98,63 Euro
 
-## Trade Republic setzt auf eine höhere Einlagenobergrenze
+Zum regulären Satz von 2,85 Prozent würde eine Einlage von 10.000 Euro im gleichen Zeitraum rund 46,85 Euro einbringen. Der zusätzliche Ertrag durch die sechs Prozent beträgt somit knapp 52 Euro.
 
-Der Wettbewerber <a href="https://traderepublic.com/de-de/zinsen" target="_blank" rel="noopener nofollow">Trade Republic</a> bewirbt seinerseits fünf Prozent Jahreszins für Neukunden auf ein Guthaben von maximal 20.000 Euro bis zum 1. Februar 2027. Die beiden Aktionen haben somit unterschiedliche Grenzen und Endtermine.
+Die Rechnung unterstellt ein gleichbleibendes Guthaben während der gesamten Beispielperiode. Der mögliche Zinseszinseffekt aus monatlichen Gutschriften bleibt unberücksichtigt. Die tatsächliche Gutschrift hängt von den verzinsten Tagen, dem Kontostand, der Zinsberechnung und gegebenenfalls anfallenden Steuern ab. Die sechs Prozent beziehen sich also auf ein Jahr, nicht auf den gesamten zweimonatigen Aktionszeitraum.
 
-Das zeigt, warum sich die Rangfolge der Werbezinsen nicht ohne Weiteres auf den Gesamtertrag übertragen lässt. Bei größeren Guthaben kommt der Verzinsung oberhalb der jeweiligen Obergrenze mehr Gewicht zu. Auch der Zeitpunkt der Kontoeröffnung beeinflusst, wie lange ein Aktionssatz genutzt werden kann.
+## Trade Republic bietet fünf Prozent auf eine höhere Einlage
 
-## Bankeinlagen und Geldmarktfonds sind rechtlich verschieden
+Mit dem Neujahrsangebot verschärft Scalable Capital den Wettbewerb um Sparguthaben. Konkurrent Trade Republic hat seinerseits eine Zinsaktion gestartet. Laut <a href="https://assets.traderepublic.com/assets/files/PressRelease_Interest_DE_DE.pdf" target="_blank" rel="noopener nofollow">Mitteilung von Trade Republic</a> erhalten Neukunden fünf Prozent Jahreszins auf Guthaben bis 20.000 Euro bis zum 1. Februar 2027.
 
-Scalable erläutert auf seiner Produktseite, dass die Verwahrung vom gewählten Kontomodell abhängt. Beim Modell ohne PRIME+ kommen neben Bankeinlagen auch Geldmarktfonds infrage. Im Modell PRIME+ beschreibt der Anbieter eine mögliche Aufteilung auf mehrere Banken.
+Scalable bietet damit den höheren Aktionszins und einen späteren Endtermin, Trade Republic dagegen eine doppelt so hohe Betragsgrenze. Ein Vergleich allein anhand des beworbenen Zinssatzes greift deshalb zu kurz. Bei größeren Guthaben kommt auch der regulären Verzinsung oberhalb der jeweiligen Aktionsgrenze eine wichtige Rolle zu. Ebenso relevant ist der Zeitpunkt, zu dem das Geld tatsächlich eingezahlt wird.
 
-Die <a href="https://bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung_node.html" target="_blank" rel="noopener nofollow">Bundesanstalt für Finanzdienstleistungsaufsicht</a> unterscheidet zwischen gesetzlich geschützten Einlagen und Wertpapieren. Der reguläre gesetzliche Einlagenschutz beträgt 100.000 Euro pro Kunde und Bank. Fondsanteile sind dagegen keine geschützten Bankeinlagen. Die für Fonds geltenden Schutzvorschriften verhindern keine marktbedingten Wertverluste. Deshalb sind neben dem Zinssatz auch die tatsächliche Guthabenverteilung und die Vertragsbedingungen für die Beurteilung des Produkts relevant.
+## Einlagensicherung: Unterschiede zwischen Banken und Geldmarktfonds
 
-## Fazit: Die Laufzeit begrenzt den Zinsvorteil
+Bei Scalable hängt die Verwahrung des Guthabens vom gewählten Kontomodell ab. Im Tarif PRIME+ kann das Geld auf bis zu fünf Banken verteilt und dadurch eine gesetzliche Einlagensicherung von bis zu insgesamt 500.000 Euro erreicht werden. Ohne PRIME+ kann das Guthaben bei Banken, in Geldmarktfonds oder in einer Kombination aus beidem verwahrt werden. Die konkrete Aufteilung kann sich ändern.
 
-Die berichtete Zinsaktion von Scalable Capital zeigt, wie intensiv Finanzanbieter inzwischen um neue Kunden konkurrieren. Bei einer Einlage von 10.000 Euro ergeben sechs Prozent Jahreszins über beispielhafte 60 Tage knapp 99 Euro vor Steuern. Gegenüber dem ebenfalls berichteten regulären Zinssatz beträgt der zusätzliche Ertrag rund 52 Euro. Die tatsächlichen Beträge hängen allerdings von den endgültigen Aktionsbedingungen und der Dauer der Verzinsung ab. Überdies unterscheiden sich die Verwahrmodelle der Anbieter rechtlich. Bankeinlagen und Geldmarktfonds bieten nicht denselben Schutz. Der entscheidende Maßstab für einen sachgerechten Vergleich ist deshalb der gesamte Ertrag über den jeweiligen Anlagezeitraum bei vergleichbaren Kosten und Risiken.
+Nach Angaben der <a href="https://bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung.html" target="_blank" rel="noopener nofollow">Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)</a> sind Bankeinlagen grundsätzlich bis 100.000 Euro je Kunde und Kreditinstitut gesetzlich abgesichert. Geldmarktfonds unterliegen hingegen anderen Schutzvorschriften und sind keine gesetzlich gesicherten Bankeinlagen. Auch bei solchen Fonds sind Wertverluste möglich.
+
+Wer Tagesgeldangebote vergleicht, sollte deshalb neben dem Aktionszins die tatsächliche Guthabenverteilung, mögliche Tarifkosten und den Schutz des angelegten Geldes berücksichtigen.
+
+## Fazit: Sechs Prozent sind attraktiv, aber zeitlich begrenzt
+
+Scalable Capital bietet Neukunden ab Januar 2027 einen offiziell bestätigten Tagesgeldzins von sechs Prozent pro Jahr auf maximal 10.000 Euro. Über 60 Tage bringt die volle Einlage rechnerisch knapp 99 Euro vor Steuern. Gegenüber dem regulären Zinssatz ergibt sich ein Mehrertrag von rund 52 Euro. Auch Bestandskunden profitieren von der Anhebung des variablen Tagesgeldzinses auf 2,85 Prozent zum Jahreswechsel. Für Sparer bleibt jedoch entscheidend, wie lange sie den Sonderzins tatsächlich nutzen können und wie ihr Guthaben verwahrt wird. Erst der Vergleich von Gesamtertrag, Anlagehöhe, möglichen Gebühren und Einlagenschutz zeigt, welches Angebot zur eigenen finanziellen Situation passt.
 
 ## Redaktioneller SEO-Block
 
 ### Fünf alternative Überschriften
-1. Scalable Capital: Was hinter den gemeldeten sechs Prozent steckt
-2. Sechs Prozent Tagesgeld: Der tatsächliche Ertrag im Rechenbeispiel
-3. Scalable gegen Trade Republic: Was die Aktionszinsen unterscheidet
-4. Tagesgeld zum Jahreswechsel: Warum die Zinsgrenze entscheidend ist
-5. Scalable Capital und der Zinswettbewerb: Welche Konditionen noch offen sind
+1. Scalable Capital bestätigt sechs Prozent Tagesgeld ab Januar 2027
+2. Sechs Prozent Tagesgeld bei Scalable: Was Sparer wirklich verdienen
+3. Scalable Capital erhöht Tagesgeldzins und startet Neukundenaktion
+4. Scalable gegen Trade Republic: Sechs oder fünf Prozent Zinsen?
+5. Scalable-Tagesgeld: Was 10.000 Euro mit dem Neujahrszins bringen
 
 ### Neun Fragewort-Bulletpoints
-- Wann soll der neue Aktionszins beginnen?
-- Welche Einlagenobergrenze nennen die Medienberichte?
-- Wie viel bringen 10.000 Euro über 60 Tage?
-- Worin unterscheiden sich Aktionszins und regulärer Zins?
-- Warum sind die endgültigen Teilnahmebedingungen wichtig?
-- Welche Konditionen bewirbt Konkurrent Trade Republic?
-- Wie beeinflusst die Laufzeit den Zinsertrag?
-- Welche Einlagen schützt die gesetzliche Einlagensicherung?
+- Wann beginnt die Tagesgeldaktion von Scalable Capital?
+- Wer erhält den Neujahrszins von sechs Prozent?
+- Welche Guthabenobergrenze gilt für die Aktion?
+- Wie viel Zinsen bringen 10.000 Euro in 60 Tagen?
+- Welcher Zinssatz gilt für Bestandskunden ab Januar?
+- Was passiert mit Guthaben oberhalb der Aktionsgrenze?
+- Worin unterscheidet sich das Angebot von Trade Republic?
+- Wie hoch ist die gesetzliche Einlagensicherung bei PRIME+?
 - Weshalb gelten für Geldmarktfonds andere Schutzregeln?
 
 ### Drei Meta-Titles
-1. Scalable Capital: Sechs Prozent Tagesgeld im Check
-2. Scalable Tagesgeld: Was der Aktionszins bringt
-3. Tagesgeld mit sechs Prozent: Ertrag und Risiken
+1. Scalable Capital: 6 Prozent Tagesgeld ab Januar 2027
+2. Scalable Tagesgeld: So viel bringt der 6-Prozent-Zins
+3. Scalable gegen Trade Republic: Tagesgeld im Check
 
 ### Drei Meta-Descriptions
-1. Scalable Capital soll Neukunden sechs Prozent aufs Tagesgeld zahlen. Wie viel der befristete Aktionszins bringt und welche Bedingungen noch offen sind.
-2. Medien melden einen neuen Aktionszins von Scalable Capital. Rechenbeispiele zeigen den Ertrag und erklären die Unterschiede zur gesetzlichen Einlagensicherung.
-3. Sechs Prozent Tagesgeld klingen attraktiv, gelten laut Berichten aber nur begrenzt. Was Laufzeit, Einlagenobergrenze und Geldmarktfonds für den Ertrag bedeuten.
+1. Scalable Capital bietet Neukunden ab Januar 2027 sechs Prozent Tagesgeldzins auf bis zu 10.000 Euro. Wie hoch der tatsächliche Zinsertrag ausfallen kann.
+2. Sechs Prozent aufs Tagesgeld bei Scalable Capital: Welche Bedingungen ab Januar 2027 gelten, wie viel der Aktionszins bringt und was Bestandskunden erhalten.
+3. Scalable Capital erhöht den Tagesgeldzins auf 2,85 Prozent und lockt Neukunden mit sechs Prozent. Was Laufzeit, Einlagengrenze und Einlagenschutz bedeuten.
