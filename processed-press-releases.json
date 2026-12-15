@@ -690,6 +690,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-15_1758_krankenkassen-finanzkommission-gesundheitsdepot-2040.md",
       "processed_at": "2026-12-15T17:58:00+01:00"
+    },
+    {
+      "gmail_message_id": "1a2788558e2680e3",
+      "subject": "Großhandelspreise im November 2026: +8,0 % gegenüber November 2025",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-15_1805_grosshandelspreise-november-energie-chemie.md",
+      "processed_at": "2026-12-15T18:05:00+01:00"
     }
   ]
 }
