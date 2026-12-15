@@ -1,33 +1,37 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-15T08:02:29.068Z",
+  "captured_at": "2026-12-15T08:32:18.119Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "saturn 5.000+ arrow_upward 1.000 % vor 3 Stunden trending_up Aktiv",
+      "text": "saturn 5.000+ arrow_upward 1.000 % vor 3 Stunden trending_up Aktiv saturn filialen schließen",
       "links": []
     },
     {
-      "text": "scalable capital tagesgeld 2.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
+      "text": "scalable capital tagesgeld 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "christian hecker 1.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv trade republic",
+      "text": "christian hecker 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv trade republic",
       "links": []
     },
     {
-      "text": "kaufkraft 1.000+ arrow_upward 800 % vor 2 Stunden trending_up Aktiv",
+      "text": "handelsabkommen 1.000+ arrow_upward 900 % vor 2 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "handelsabkommen 500+ arrow_upward 800 % vor 1 Stunde trending_up Aktiv",
+      "text": "kaufkraft 1.000+ arrow_upward 800 % vor 3 Stunden trending_up Aktiv",
       "links": []
     },
     {
-      "text": "baywa 500+ arrow_upward 300 % vor 3 Stunden trending_up Aktiv",
+      "text": "weilheim 500+ arrow_upward 700 % vor 1 Stunde trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "nordisch.info 500+ arrow_upward 800 % vor 1 Stunde trending_up Aktiv nordisch info",
       "links": []
     },
     {
@@ -35,27 +39,15 @@
       "links": []
     },
     {
-      "text": "weilheim 200+ arrow_upward 800 % vor 1 Stunde trending_up Aktiv",
+      "text": "erneuerbare-energien-gesetz 200+ arrow_upward 300 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
-      "text": "nordisch.info 200+ arrow_upward 700 % vor 30 Minuten trending_up Aktiv",
+      "text": "neuruppin 200+ arrow_upward 400 % vor 1 Stunde trending_up Aktiv",
       "links": []
     },
     {
-      "text": "neuruppin 200+ arrow_upward 400 % vor 30 Minuten trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "erneuerbare-energien-gesetz 200+ arrow_upward 300 % vor 10 Minuten trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "boeing 777x 100+ arrow_upward 200 % vor 50 Minuten trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "hohen neuendorf 100+ arrow_upward 200 % vor 10 Minuten trending_up Aktiv",
+      "text": "hohen neuendorf 100+ arrow_upward 200 % vor 40 Minuten trending_up Aktiv",
       "links": []
     },
     {
@@ -63,23 +55,27 @@
       "links": []
     },
     {
-      "text": "trending_upAktivscalable capital tagesgeld2.000+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivscalable capital tagesgeld2.000+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivchristian hecker1.000+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivchristian hecker2.000+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivkaufkraft1.000+ Suchanfragen·vor 2 Std.",
+      "text": "trending_upAktivhandelsabkommen1.000+ Suchanfragen·vor 2 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivhandelsabkommen500+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktivkaufkraft1.000+ Suchanfragen·vor 3 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivbaywa500+ Suchanfragen·vor 3 Std.",
+      "text": "trending_upAktivweilheim500+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivnordisch.info500+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
@@ -87,27 +83,15 @@
       "links": []
     },
     {
-      "text": "trending_upAktivweilheim200+ Suchanfragen·vor 1 Std.",
+      "text": "trending_upAktiverneuerbare-energien-gesetz200+ Suchanfragen·vor 40 m",
       "links": []
     },
     {
-      "text": "trending_upAktivnordisch.info200+ Suchanfragen·vor 30 m",
+      "text": "trending_upAktivneuruppin200+ Suchanfragen·vor 1 Std.",
       "links": []
     },
     {
-      "text": "trending_upAktivneuruppin200+ Suchanfragen·vor 30 m",
-      "links": []
-    },
-    {
-      "text": "trending_upAktiverneuerbare-energien-gesetz200+ Suchanfragen·vor 10 m",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivboeing 777x100+ Suchanfragen·vor 50 m",
-      "links": []
-    },
-    {
-      "text": "trending_upAktivhohen neuendorf100+ Suchanfragen·vor 10 m",
+      "text": "trending_upAktivhohen neuendorf100+ Suchanfragen·vor 40 m",
       "links": []
     }
   ],
@@ -125,5 +109,5 @@
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n15.12.26, 09:02\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nsaturn\n\t\n5.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nscalable capital tagesgeld\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nchristian hecker\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\ntrade republic\n\t\n\n\n\t\nkaufkraft\n\t\n1.000+\narrow_upward\n800 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nhandelsabkommen\n\t\n500+\narrow_upward\n800 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nbaywa\n\t\n500+\narrow_upward\n300 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ntarifverhandlung\n\t\n500+\narrow_upward\n300 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nweilheim\n\t\n200+\narrow_upward\n800 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nnordisch.info\n\t\n200+\narrow_upward\n700 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nneuruppin\n\t\n200+\narrow_upward\n400 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nerneuerbare-energien-gesetz\n\t\n200+\narrow_upward\n300 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nboeing 777x\n\t\n100+\narrow_upward\n200 %\n\t\nvor 50 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nhohen neuendorf\n\t\n100+\narrow_upward\n200 %\n\t\nvor 10 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–13 von 13\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n15.12.26, 09:32\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nsaturn\n\t\n5.000+\narrow_upward\n1.000 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\nsaturn filialen schließen\n\t\n\n\n\t\nscalable capital tagesgeld\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nchristian hecker\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\ntrade republic\n\t\n\n\n\t\nhandelsabkommen\n\t\n1.000+\narrow_upward\n900 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nkaufkraft\n\t\n1.000+\narrow_upward\n800 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nweilheim\n\t\n500+\narrow_upward\n700 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nnordisch.info\n\t\n500+\narrow_upward\n800 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\nnordisch info\n\t\n\n\n\t\ntarifverhandlung\n\t\n500+\narrow_upward\n300 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nerneuerbare-energien-gesetz\n\t\n200+\narrow_upward\n300 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nneuruppin\n\t\n200+\narrow_upward\n400 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nhohen neuendorf\n\t\n100+\narrow_upward\n200 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–11 von 11\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
