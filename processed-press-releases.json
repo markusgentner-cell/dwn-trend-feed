@@ -676,6 +676,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-15_0701_batteriezuege-kfw-nordlb-siemens-niedersachsen.md",
       "processed_at": "2026-12-15T07:01:37+01:00"
+    },
+    {
+      "gmail_message_id": "1a263ebfaf143038",
+      "subject": "Tourismus in Deutschland im Oktober 2026: 0,1 % mehr Übernachtungen...",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-15_0758_tourismus-uebernachtungsrekord-hotellerie-auslandsnachfrage.md",
+      "processed_at": "2026-12-15T07:58:26+01:00"
     }
   ]
 }
