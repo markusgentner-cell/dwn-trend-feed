@@ -683,6 +683,13 @@
       "status": "processed",
       "article_path": "articles/mail/2026-12-15_0758_tourismus-uebernachtungsrekord-hotellerie-auslandsnachfrage.md",
       "processed_at": "2026-12-15T07:58:26+01:00"
+    },
+    {
+      "gmail_message_id": "1a27a46df53fd093",
+      "subject": "IW-Nachricht: Krankenversicherung: Kommission spricht sich gegen höhere Beitragslasten aus",
+      "status": "processed",
+      "article_path": "articles/mail/2026-12-15_1758_krankenkassen-finanzkommission-gesundheitsdepot-2040.md",
+      "processed_at": "2026-12-15T17:58:00+01:00"
     }
   ]
 }
