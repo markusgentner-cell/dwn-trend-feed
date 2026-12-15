@@ -1,40 +1,98 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-15T07:03:53.571Z",
+  "captured_at": "2026-12-15T07:33:38.680Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "saturn\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "saturn 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "scalable capital tagesgeld\n1.000+\narrow_upward\n1.000 %\nvor 40 Minuten\ntrending_up\nAktiv"
+      "text": "scalable capital tagesgeld 1.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "kaufkraft\n500+\narrow_upward\n800 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "christian hecker 1.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv trade republic",
+      "links": []
     },
     {
-      "text": "baywa\n500+\narrow_upward\n300 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "kaufkraft 500+ arrow_upward 800 % vor 2 Stunden trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "christian hecker\n200+\narrow_upward\n1.000 %\nvor 30 Minuten\ntrending_up\nAktiv"
+      "text": "handelsabkommen 500+ arrow_upward 700 % vor 1 Stunde trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "getränkeindustrie\n200+\narrow_upward\n200 %\nvor 3 Stunden\ntrending_up\nAktiv"
+      "text": "baywa 500+ arrow_upward 400 % vor 3 Stunden trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "handelsabkommen\n200+\narrow_upward\n700 %\nvor 50 Minuten\ntrending_up\nAktiv"
+      "text": "getränkeindustrie 500+ arrow_upward 300 % vor 3 Stunden trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "tarifverhandlung\n200+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "tarifverhandlung 200+ arrow_upward 300 % vor 1 Stunde trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "micron technology\n200+\narrow_upward\n200 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "micron technology 200+ arrow_upward 200 % vor 1 Stunde trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "abfall\n100+\narrow_upward\n200 %\nvor 30 Minuten\ntrending_up\nAktiv"
+      "text": "boeing 777x 100+ arrow_upward 200 % vor 20 Minuten trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "abfall 100+ arrow_upward 300 % vor 1 Stunde trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivsaturn2.000+ Suchanfragen·vor 2 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivscalable capital tagesgeld1.000+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivchristian hecker1.000+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivkaufkraft500+ Suchanfragen·vor 2 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivhandelsabkommen500+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivbaywa500+ Suchanfragen·vor 3 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivgetränkeindustrie500+ Suchanfragen·vor 3 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivtarifverhandlung200+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivmicron technology200+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivboeing 777x100+ Suchanfragen·vor 20 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivabfall100+ Suchanfragen·vor 1 Std.",
+      "links": []
     }
   ],
   "links": [
@@ -47,45 +105,9 @@
       "href": "https://trends.google.de/home"
     },
     {
-      "text": "",
-      "href": "https://www.google.com/intl/de/about/products"
-    },
-    {
       "text": "Anmelden",
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
-    },
-    {
-      "text": "",
-      "href": "https://trends.withgoogle.com/de/year-in-search/2026/de/"
-    },
-    {
-      "text": "",
-      "href": "https://support.google.com/trends?hl=de"
-    },
-    {
-      "text": "Datenschutz",
-      "href": "https://policies.google.com/privacy?hl=de"
-    },
-    {
-      "text": "Nutzungsbedingungen",
-      "href": "https://policies.google.com/terms?hl=de"
-    },
-    {
-      "text": "Feedback geben",
-      "href": ""
-    },
-    {
-      "text": "Info",
-      "href": "https://about.google/?hl=de"
-    },
-    {
-      "text": "help\nHilfe",
-      "href": "https://support.google.com/trends?hl=de"
-    },
-    {
-      "text": "",
-      "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n15.12.26, 08:03\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nsaturn\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nscalable capital tagesgeld\n1.000+\narrow_upward\n1.000 %\nvor 40 Minuten\ntrending_up\nAktiv\nkaufkraft\n500+\narrow_upward\n800 %\nvor 1 Stunde\ntrending_up\nAktiv\nbaywa\n500+\narrow_upward\n300 %\nvor 2 Stunden\ntrending_up\nAktiv\nchristian hecker\n200+\narrow_upward\n1.000 %\nvor 30 Minuten\ntrending_up\nAktiv\ngetränkeindustrie\n200+\narrow_upward\n200 %\nvor 3 Stunden\ntrending_up\nAktiv\nhandelsabkommen\n200+\narrow_upward\n700 %\nvor 50 Minuten\ntrending_up\nAktiv\ntarifverhandlung\n200+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv\nmicron technology\n200+\narrow_upward\n200 %\nvor 1 Stunde\ntrending_up\nAktiv\nabfall\n100+\narrow_upward\n200 %\nvor 30 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–10 von 10\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n15.12.26, 08:33\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nsaturn\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nscalable capital tagesgeld\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nchristian hecker\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\ntrade republic\n\t\n\n\n\t\nkaufkraft\n\t\n500+\narrow_upward\n800 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\nhandelsabkommen\n\t\n500+\narrow_upward\n700 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nbaywa\n\t\n500+\narrow_upward\n400 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngetränkeindustrie\n\t\n500+\narrow_upward\n300 %\n\t\nvor 3 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ntarifverhandlung\n\t\n200+\narrow_upward\n300 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nmicron technology\n\t\n200+\narrow_upward\n200 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nboeing 777x\n\t\n100+\narrow_upward\n200 %\n\t\nvor 20 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nabfall\n\t\n100+\narrow_upward\n300 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–11 von 11\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
