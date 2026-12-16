@@ -1,58 +1,28 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-16T14:15:21.547Z",
+  "captured_at": "2026-12-16T14:15:43.779Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "FOCUS online atom-u-boot 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv u-boot",
-      "links": []
+      "text": "atom-u-boot\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nu-boot"
     },
     {
-      "text": "DIE ZEIT vw news 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
-      "links": []
+      "text": "vw news\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "FAZ kryptowährung 1.000+ arrow_upward 1.000 % vor 50 Minuten trending_up Aktiv",
-      "links": []
+      "text": "kryptowährung\n1.000+\narrow_upward\n1.000 %\nvor 50 Minuten\ntrending_up\nAktiv"
     },
     {
-      "text": "Der Aktionär alphabet inc. 500+ arrow_upward 400 % vor 2 Stunden trending_up Aktiv",
-      "links": []
+      "text": "alphabet inc.\n500+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "shz schwertransport 200+ arrow_upward 500 % vor 30 Minuten trending_up Aktiv",
-      "links": []
+      "text": "schwertransport\n200+\narrow_upward\n500 %\nvor 30 Minuten\ntrending_up\nAktiv"
     },
     {
-      "text": "WAZ müllwagen 100+ arrow_upward 100 % vor 40 Minuten trending_up Aktiv",
-      "links": []
-    },
-    {
-      "text": "FOCUS onlinetrending_upAktivatom-u-boot2.000+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "DIE ZEITtrending_upAktivvw news2.000+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "FAZtrending_upAktivkryptowährung1.000+ Suchanfragen·vor 50 m",
-      "links": []
-    },
-    {
-      "text": "Der Aktionärtrending_upAktivalphabet inc.500+ Suchanfragen·vor 2 Std.",
-      "links": []
-    },
-    {
-      "text": "shztrending_upAktivschwertransport200+ Suchanfragen·vor 30 m",
-      "links": []
-    },
-    {
-      "text": "WAZtrending_upAktivmüllwagen100+ Suchanfragen·vor 40 m",
-      "links": []
+      "text": "müllwagen\n100+\narrow_upward\n100 %\nvor 40 Minuten\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -65,9 +35,45 @@
       "href": "https://trends.google.de/home"
     },
     {
+      "text": "",
+      "href": "https://www.google.com/intl/de/about/products"
+    },
+    {
       "text": "Anmelden",
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
+    },
+    {
+      "text": "",
+      "href": "https://trends.withgoogle.com/de/year-in-search/2026/de/"
+    },
+    {
+      "text": "",
+      "href": "https://support.google.com/trends?hl=de"
+    },
+    {
+      "text": "Datenschutz",
+      "href": "https://policies.google.com/privacy?hl=de"
+    },
+    {
+      "text": "Nutzungsbedingungen",
+      "href": "https://policies.google.com/terms?hl=de"
+    },
+    {
+      "text": "Feedback geben",
+      "href": ""
+    },
+    {
+      "text": "Info",
+      "href": "https://about.google/?hl=de"
+    },
+    {
+      "text": "help\nHilfe",
+      "href": "https://support.google.com/trends?hl=de"
+    },
+    {
+      "text": "",
+      "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n16.12.26, 15:15\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\nFOCUS online\n\t\natom-u-boot\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\nu-boot\n\t\n\n\nDIE ZEIT\n\t\nvw news\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\nFAZ\n\t\nkryptowährung\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 50 Minuten\ntrending_up\nAktiv\n\t\t\n\n\nDer Aktionär\n\t\nalphabet inc.\n\t\n500+\narrow_upward\n400 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\nshz\n\t\nschwertransport\n\t\n200+\narrow_upward\n500 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\n\n\nWAZ\n\t\nmüllwagen\n\t\n100+\narrow_upward\n100 %\n\t\nvor 40 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n16.12.26, 15:15\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\natom-u-boot\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nu-boot\nvw news\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nkryptowährung\n1.000+\narrow_upward\n1.000 %\nvor 50 Minuten\ntrending_up\nAktiv\nalphabet inc.\n500+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv\nschwertransport\n200+\narrow_upward\n500 %\nvor 30 Minuten\ntrending_up\nAktiv\nmüllwagen\n100+\narrow_upward\n100 %\nvor 40 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
