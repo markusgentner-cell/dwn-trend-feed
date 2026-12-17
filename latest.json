@@ -1,25 +1,22 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-17T09:41:38.433Z",
+  "captured_at": "2026-12-17T16:10:50.809Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "volkswagen\n2.000+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "ezb\n5.000+\narrow_upward\n800 %\nvor 3 Stunden\ntrending_up\nAktiv\nezb leitzinsen\nleitzins\nezb zinserhöhung\n+ 3 weitere"
     },
     {
-      "text": "energiewende\n1.000+\narrow_upward\n1.000 %\nvor 40 Minuten\ntrending_up\nAktiv"
+      "text": "antonow an-124\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "ezb zinsentscheid\n500+\narrow_upward\n100 %\nvor 3 Stunden\ntrending_up\nAktiv"
+      "text": "würth-gruppe\n1.000+\narrow_upward\n500 %\nvor 2 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "pirmasens\n500+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv"
-    },
-    {
-      "text": "regierung\n200+\narrow_upward\n500 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "judite sousa\n200+\narrow_upward\n400 %\nvor 40 Minuten\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -72,5 +69,5 @@
       "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n17.12.26, 10:41\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nvolkswagen\n2.000+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv\nenergiewende\n1.000+\narrow_upward\n1.000 %\nvor 40 Minuten\ntrending_up\nAktiv\nezb zinsentscheid\n500+\narrow_upward\n100 %\nvor 3 Stunden\ntrending_up\nAktiv\npirmasens\n500+\narrow_upward\n300 %\nvor 1 Stunde\ntrending_up\nAktiv\nregierung\n200+\narrow_upward\n500 %\nvor 1 Stunde\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–5 von 5\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n17.12.26, 17:10\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nezb\n5.000+\narrow_upward\n800 %\nvor 3 Stunden\ntrending_up\nAktiv\nezb leitzinsen\nleitzins\nezb zinserhöhung\n+ 3 weitere\nantonow an-124\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nwürth-gruppe\n1.000+\narrow_upward\n500 %\nvor 2 Stunden\ntrending_up\nAktiv\njudite sousa\n200+\narrow_upward\n400 %\nvor 40 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–4 von 4\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
