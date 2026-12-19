@@ -1,7 +1,7 @@
 {
   "ok": false,
   "status": "collector_error",
-  "captured_at": "2026-12-19T21:22:43.625Z",
+  "captured_at": "2026-12-19T21:52:45.565Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "error": "Error: page.waitForTimeout: Target page, context or browser has been closed"
 }
