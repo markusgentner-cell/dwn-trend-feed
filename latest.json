@@ -1,7 +1,7 @@
 {
   "ok": false,
   "status": "collector_error",
-  "captured_at": "2026-12-20T22:22:40.118Z",
+  "captured_at": "2026-12-20T22:52:38.404Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
-  "error": "Error: locator.count: Target page, context or browser has been closed"
+  "error": "Error: page.goto: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - navigating to \"https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume\", waiting until \"domcontentloaded\"\u001b[22m\n"
 }
