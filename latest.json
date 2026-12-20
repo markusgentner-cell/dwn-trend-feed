@@ -1,22 +1,58 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-20T19:29:05.238Z",
+  "captured_at": "2026-12-20T19:52:50.776Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "rentenbescheid24.de\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "rentenbescheid24.de 2.000+ arrow_upward 1.000 % vor 2 Stunden trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "bitcoin kurs\n2.000+\narrow_upward\n200 %\nvor 20 Minuten\ntrending_up\nAktiv"
+      "text": "goldpreis prognose 2.000+ arrow_upward 1.000 % vor 30 Minuten trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "abriss\n1.000+\narrow_upward\n900 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "bitcoin kurs 2.000+ arrow_upward 200 % vor 50 Minuten trending_up Aktiv",
+      "links": []
     },
     {
-      "text": "buffett-indikator\n500+\narrow_upward\n700 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "abriss 1.000+ arrow_upward 1.000 % vor 1 Stunde trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "buffett-indikator 1.000+ arrow_upward 700 % vor 1 Stunde trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "whistleblower 200+ arrow_upward 200 % vor 30 Minuten trending_up Aktiv",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivrentenbescheid24.de2.000+ Suchanfragen·vor 2 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivgoldpreis prognose2.000+ Suchanfragen·vor 30 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivbitcoin kurs2.000+ Suchanfragen·vor 50 m",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivabriss1.000+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivbuffett-indikator1.000+ Suchanfragen·vor 1 Std.",
+      "links": []
+    },
+    {
+      "text": "trending_upAktivwhistleblower200+ Suchanfragen·vor 30 m",
+      "links": []
     }
   ],
   "links": [
@@ -29,45 +65,9 @@
       "href": "https://trends.google.de/home"
     },
     {
-      "text": "",
-      "href": "https://www.google.com/intl/de/about/products"
-    },
-    {
       "text": "Anmelden",
       "href": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&followup=https://trends.google.de/trending?geo%3DDE%26hl%3Dde%26hours%3D4%26category%3D3%26status%3Dactive%26sort%3Dsearch-volume&hl=de&ec=GAZAgAU"
-    },
-    {
-      "text": "",
-      "href": "https://trends.withgoogle.com/de/year-in-search/2026/de/"
-    },
-    {
-      "text": "",
-      "href": "https://support.google.com/trends?hl=de"
-    },
-    {
-      "text": "Datenschutz",
-      "href": "https://policies.google.com/privacy?hl=de"
-    },
-    {
-      "text": "Nutzungsbedingungen",
-      "href": "https://policies.google.com/terms?hl=de"
-    },
-    {
-      "text": "Feedback geben",
-      "href": ""
-    },
-    {
-      "text": "Info",
-      "href": "https://about.google/?hl=de"
-    },
-    {
-      "text": "help\nHilfe",
-      "href": "https://support.google.com/trends?hl=de"
-    },
-    {
-      "text": "",
-      "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n20.12.26, 20:28\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nrentenbescheid24.de\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv\nbitcoin kurs\n2.000+\narrow_upward\n200 %\nvor 20 Minuten\ntrending_up\nAktiv\nabriss\n1.000+\narrow_upward\n900 %\nvor 1 Stunde\ntrending_up\nAktiv\nbuffett-indikator\n500+\narrow_upward\n700 %\nvor 1 Stunde\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–4 von 4\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_back_ios_new\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\n\t\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n20.12.26, 20:52\n\t\nSuchvolumen\nNach Suchvolumen sortieren\n\t\nGestartet\nNach aktuellstem Datum sortieren\ninfo\n\t\nTrendaufschlüsselung\ninfo\n\tLetzte 4 Stunden\n\n\n\n\t\nrentenbescheid24.de\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 2 Stunden\ntrending_up\nAktiv\n\t\t\n\n\n\t\ngoldpreis prognose\n\t\n2.000+\narrow_upward\n1.000 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nbitcoin kurs\n\t\n2.000+\narrow_upward\n200 %\n\t\nvor 50 Minuten\ntrending_up\nAktiv\n\t\t\n\n\n\t\nabriss\n\t\n1.000+\narrow_upward\n1.000 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nbuffett-indikator\n\t\n1.000+\narrow_upward\n700 %\n\t\nvor 1 Stunde\ntrending_up\nAktiv\n\t\t\n\n\n\t\nwhistleblower\n\t\n200+\narrow_upward\n200 %\n\t\nvor 30 Minuten\ntrending_up\nAktiv\n\t\t\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch"
 }
