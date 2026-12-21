@@ -1,19 +1,22 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-21T10:26:28.585Z",
+  "captured_at": "2026-12-21T19:57:33.328Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "kältewelle\n1.000+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "sozialhilfe\n10.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "bärbel heidebroek\n200+\narrow_upward\n200 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "msc cruises meyer werft\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv"
     },
     {
-      "text": "warmwasser\n100+\narrow_upward\n300 %\nvor 10 Minuten\ntrending_up\nAktiv"
+      "text": "havalimanı\n200+\narrow_upward\n400 %\nvor 1 Stunde\ntrending_up\nAktiv"
+    },
+    {
+      "text": "пенсия\n200+\narrow_upward\n100 %\nvor 40 Minuten\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -66,5 +69,5 @@
       "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n21.12.26, 11:26\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nkältewelle\n1.000+\narrow_upward\n400 %\nvor 2 Stunden\ntrending_up\nAktiv\nbärbel heidebroek\n200+\narrow_upward\n200 %\nvor 2 Stunden\ntrending_up\nAktiv\nwarmwasser\n100+\narrow_upward\n300 %\nvor 10 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–3 von 3\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n21.12.26, 20:57\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nsozialhilfe\n10.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nmsc cruises meyer werft\n2.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv\nhavalimanı\n200+\narrow_upward\n400 %\nvor 1 Stunde\ntrending_up\nAktiv\nпенсия\n200+\narrow_upward\n100 %\nvor 40 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–4 von 4\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
