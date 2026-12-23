@@ -1,49 +1,28 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-23T09:52:32.686Z",
+  "captured_at": "2026-12-23T17:01:35.205Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "lohnsteuer\n20.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
+      "text": "martin gradl rtl\n5.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nroberta bieling\ngradl rtl\nrtl gradl\n+ 1 weitere"
     },
     {
-      "text": "lidl\n10.000+\narrow_upward\n200 %\nvor 3 Stunden\ntrending_up\nAktiv\nedeka"
+      "text": "quelle\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "elektroauto news\n5.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "bitcoin prognose 2027\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "goldpreis prognose\n5.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv"
+      "text": "wärmepumpe\n1.000+\narrow_upward\n400 %\nvor 50 Minuten\ntrending_up\nAktiv"
     },
     {
-      "text": "arzt\n5.000+\narrow_upward\n700 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "riesenrad\n500+\narrow_upward\n600 %\nvor 1 Stunde\ntrending_up\nAktiv"
     },
     {
-      "text": "btc-echo\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
-    },
-    {
-      "text": "международный валютный фонд\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
-    },
-    {
-      "text": "volkswagen ag\n2.000+\narrow_upward\n1.000 %\nvor 40 Minuten\ntrending_up\nAktiv"
-    },
-    {
-      "text": "flugbegleiter\n1.000+\narrow_upward\n700 %\nvor 3 Stunden\ntrending_up\nAktiv"
-    },
-    {
-      "text": "allianz aktie\n500+\narrow_upward\n75 %\nvor 1 Stunde\ntrending_up\nAktiv"
-    },
-    {
-      "text": "blocktrainer\n200+\narrow_upward\n200 %\nvor 2 Stunden\ntrending_up\nAktiv"
-    },
-    {
-      "text": "avrupa birliği\n100+\narrow_upward\n200 %\nvor 20 Minuten\ntrending_up\nAktiv"
-    },
-    {
-      "text": "kraken\n100+\narrow_upward\n200 %\nvor 50 Minuten\ntrending_up\nAktiv"
+      "text": "inflation\n200+\narrow_upward\n200 %\nvor 1 Stunde\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -96,5 +75,5 @@
       "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n23.12.26, 10:52\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nlohnsteuer\n20.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nlidl\n10.000+\narrow_upward\n200 %\nvor 3 Stunden\ntrending_up\nAktiv\nedeka\nelektroauto news\n5.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\ngoldpreis prognose\n5.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\narzt\n5.000+\narrow_upward\n700 %\nvor 1 Stunde\ntrending_up\nAktiv\nbtc-echo\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nмеждународный валютный фонд\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nvolkswagen ag\n2.000+\narrow_upward\n1.000 %\nvor 40 Minuten\ntrending_up\nAktiv\nflugbegleiter\n1.000+\narrow_upward\n700 %\nvor 3 Stunden\ntrending_up\nAktiv\nallianz aktie\n500+\narrow_upward\n75 %\nvor 1 Stunde\ntrending_up\nAktiv\nblocktrainer\n200+\narrow_upward\n200 %\nvor 2 Stunden\ntrending_up\nAktiv\navrupa birliği\n100+\narrow_upward\n200 %\nvor 20 Minuten\ntrending_up\nAktiv\nkraken\n100+\narrow_upward\n200 %\nvor 50 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–13 von 13\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n23.12.26, 18:01\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nmartin gradl rtl\n5.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nroberta bieling\ngradl rtl\nrtl gradl\n+ 1 weitere\nquelle\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nbitcoin prognose 2027\n2.000+\narrow_upward\n1.000 %\nvor 2 Stunden\ntrending_up\nAktiv\nwärmepumpe\n1.000+\narrow_upward\n400 %\nvor 50 Minuten\ntrending_up\nAktiv\nriesenrad\n500+\narrow_upward\n600 %\nvor 1 Stunde\ntrending_up\nAktiv\ninflation\n200+\narrow_upward\n200 %\nvor 1 Stunde\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–6 von 6\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
