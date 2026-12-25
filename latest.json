@@ -1,19 +1,31 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-24T17:23:43.796Z",
+  "captured_at": "2026-12-25T10:21:34.228Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "rows": [
     {
-      "text": "world liberty financial\n200+\narrow_upward\n400 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "geld\n10.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv"
     },
     {
-      "text": "nintendo\n200+\narrow_upward\n100 %\nvor 20 Minuten\ntrending_up\nAktiv"
+      "text": "energiekosten\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv"
     },
     {
-      "text": "thelen\n200+\narrow_upward\n100 %\nvor 1 Stunde\ntrending_up\nAktiv"
+      "text": "steuer\n1.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv"
+    },
+    {
+      "text": "bvg\n500+\narrow_upward\n300 %\nvor 30 Minuten\ntrending_up\nAktiv"
+    },
+    {
+      "text": "solaranlage\n200+\narrow_upward\n500 %\nvor 30 Minuten\ntrending_up\nAktiv"
+    },
+    {
+      "text": "agrarheute\n200+\narrow_upward\n700 %\nvor 20 Minuten\ntrending_up\nAktiv"
+    },
+    {
+      "text": "internationale raumstation\n200+\narrow_upward\n400 %\nvor 40 Minuten\ntrending_up\nAktiv"
     }
   ],
   "links": [
@@ -66,5 +78,5 @@
       "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n24.12.26, 18:23\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nworld liberty financial\n200+\narrow_upward\n400 %\nvor 1 Stunde\ntrending_up\nAktiv\nnintendo\n200+\narrow_upward\n100 %\nvor 20 Minuten\ntrending_up\nAktiv\nthelen\n200+\narrow_upward\n100 %\nvor 1 Stunde\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–3 von 3\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n25.12.26, 11:21\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\ngeld\n10.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv\nenergiekosten\n2.000+\narrow_upward\n1.000 %\nvor 3 Stunden\ntrending_up\nAktiv\nsteuer\n1.000+\narrow_upward\n1.000 %\nvor 1 Stunde\ntrending_up\nAktiv\nbvg\n500+\narrow_upward\n300 %\nvor 30 Minuten\ntrending_up\nAktiv\nsolaranlage\n200+\narrow_upward\n500 %\nvor 30 Minuten\ntrending_up\nAktiv\nagrarheute\n200+\narrow_upward\n700 %\nvor 20 Minuten\ntrending_up\nAktiv\ninternationale raumstation\n200+\narrow_upward\n400 %\nvor 40 Minuten\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–7 von 7\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
