@@ -1,24 +1,11 @@
 {
   "ok": true,
   "status": "fresh",
-  "captured_at": "2026-12-28T11:16:42.742Z",
+  "captured_at": "2026-12-28T21:37:32.343Z",
   "source_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
   "page_title": "Aktuelle Trends – Google Trends",
   "final_url": "https://trends.google.de/trending?geo=DE&hl=de&hours=4&category=3&status=active&sort=search-volume",
-  "rows": [
-    {
-      "text": "börse\n1.000+\narrow_upward\n300 %\nvor 3 Stunden\ntrending_up\nAktiv"
-    },
-    {
-      "text": "ingolf winter prowin\n500+\narrow_upward\n900 %\nvor 1 Stunde\ntrending_up\nAktiv"
-    },
-    {
-      "text": "pirsch\n500+\narrow_upward\n300 %\nvor 2 Stunden\ntrending_up\nAktiv"
-    },
-    {
-      "text": "stuttgarter zeitung\n500+\narrow_upward\n200 %\nvor 2 Stunden\ntrending_up\nAktiv"
-    }
-  ],
+  "rows": [],
   "links": [
     {
       "text": "",
@@ -69,5 +56,5 @@
       "href": "https://policies.google.com/technologies/cookies"
     }
   ],
-  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nchecklist\nchecklist\nTrends auswählen\nsearch\nSuchtrends\nAngesagt\nNach Titel sortieren\n·\n28.12.26, 12:16\nSuchvolumen\nNach Suchvolumen sortieren\nGestartet\nNach aktuellstem Datum sortieren\ninfo\nTrendaufschlüsselung\ninfo\n Letzte 4 Stunden\nbörse\n1.000+\narrow_upward\n300 %\nvor 3 Stunden\ntrending_up\nAktiv\ningolf winter prowin\n500+\narrow_upward\n900 %\nvor 1 Stunde\ntrending_up\nAktiv\npirsch\n500+\narrow_upward\n300 %\nvor 2 Stunden\ntrending_up\nAktiv\nstuttgarter zeitung\n500+\narrow_upward\n200 %\nvor 2 Stunden\ntrending_up\nAktiv\nZeilen pro Seite\n25\n1–4 von 4\nZur ersten Seite\nZur vorherigen Seite\nZur nächsten Seite\nZur letzten Seite\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
+  "body_text": "Trends\nStartseite\nEntdecken\nAktuelle Trends\nAnmelden\nAktuelle Trends – Google Trends\nlocation_on\nDeutschland\ncalendar_month\nLetzte 4 Stunden\ncategory\nWirtschaft und Finanzen\ngrid_3x3\nNur aktive Trends\nsort\nNach Suchvolumen\narrow_forward_ios\nios_share\nExportieren\nNach Suchvolumen sortiert, absteigend\nKeine Trends entsprechen derzeit diesen Filtern\nÄndern Sie die Filter oder versuchen Sie es später noch einmal\nDatenschutz\nNutzungsbedingungen\nFeedback geben\nInfo\nhelp\nHilfe\nlanguage\nDeutsch\nAuf dieser Website werden Cookies von Google verwendet, um die Qualität von Google-Diensten zu verbessern und den Traffic zu analysieren\nWeitere Informationen\nOk"
 }
